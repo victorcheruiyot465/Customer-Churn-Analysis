@@ -69,3 +69,14 @@ pytest -q
 - Add temporal validation and probability calibration.
 - Tune intervention thresholds using an explicit retention-cost matrix.
 - Add monitoring for drift and model performance decay.
+
+
+## Interactive dashboard
+
+Install the project dependencies, then start the local dashboard:
+
+```bash
+streamlit run app.py
+```
+
+The dashboard generates synthetic customer records, compares the existing model pipeline, and shows holdout metrics. All figures remain illustrative.
